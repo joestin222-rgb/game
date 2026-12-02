@@ -1,0 +1,157 @@
+{
+  "project": "Galactic Kingdoms",
+  "current_version": "v10",
+  "saved": "2026-12-01",
+  "versions": [
+    {
+      "v": "v8",
+      "file": "game/Galactic Kingdoms v8 (original).html",
+      "notes": "Original upload: isometric 1200x1200 world map, fog, emoji-era landmarks."
+    },
+    {
+      "v": "v9",
+      "file": "game/Galactic Kingdoms v9.html",
+      "build": "python3 source/build_v9.py",
+      "notes": "Space theme; 6 concentric zones, ground darkens toward core; Celestial Citadel, Star Bastions, Relay Sanctums, Outposts, Alliance Wells; asteroid ridges with gates, plasma rifts with bridges; Nexus home base modelled on reference image; starfield backdrop."
+    },
+    {
+      "v": "v10",
+      "file": "game/Galactic Kingdoms v10.html",
+      "build": "python3 source/build_v10.py",
+      "notes": "Evenly spread layout: 1 citadel, 4 bastions, 12 sanctums, 40 outposts, 4 frontier lodges, grid of alliance wells; ~150 simulated rival cities with tiered canvas graphics, shields, tags; fog removed; map 1200x1200."
+    }
+  ],
+  "map": {
+    "size": [
+      1200,
+      1200
+    ],
+    "center": [
+      600,
+      600
+    ],
+    "zone_radii": [
+      70,
+      160,
+      280,
+      400,
+      520
+    ],
+    "zones": [
+      "Outer Rim Lv1",
+      "Drift Belt Lv2",
+      "Ion Plains Lv3",
+      "Shatterlands Lv4",
+      "Void Ruins Lv5",
+      "Core Sanctum Lv6"
+    ],
+    "zone_ground_rgb": [
+      [
+        138,
+        92,
+        70
+      ],
+      [
+        118,
+        78,
+        62
+      ],
+      [
+        98,
+        64,
+        54
+      ],
+      [
+        78,
+        50,
+        46
+      ],
+      [
+        58,
+        38,
+        40
+      ],
+      [
+        40,
+        26,
+        34
+      ]
+    ],
+    "home": [
+      180,
+      1020
+    ]
+  },
+  "pending": [
+    "User's gameplay/look reference video was never received: send it to tune movement, zoom and march animation.",
+    "Rival cities are simulated (not attackable yet).",
+    "Not browser-tested in the build environment."
+  ],
+  "files": [
+    {
+      "path": "game/Galactic Kingdoms v10.html",
+      "bytes": 987153,
+      "sha256": "40b114987bb47a8fdff490786ff87a7d620cb4e905f85be290d7e0e834aa3bcb"
+    },
+    {
+      "path": "game/Galactic Kingdoms v9.html",
+      "bytes": 983577,
+      "sha256": "d00c8bde9748a40ed9177b042cdf0ae60a6a600a4db886096b305f39e6813a82"
+    },
+    {
+      "path": "game/Galactic Kingdoms v8 (original).html",
+      "bytes": 974885,
+      "sha256": "6072b6934183c72de7d9e492ee6696027c66b47d9b2f7551112f67b38ffb9252"
+    },
+    {
+      "path": "source/v9-world-layout.js",
+      "bytes": 3802,
+      "sha256": "ea1b41355f01eff5d2974d45f43b106d9feae60036bae64bc098b2098d6636ae"
+    },
+    {
+      "path": "source/build_v9.py",
+      "bytes": 9370,
+      "sha256": "b1812b8e5a80cf885b2df8046a49ea84990617e6b21a8238d9f5042728fad14d"
+    },
+    {
+      "path": "source/build_v10.py",
+      "bytes": 6201,
+      "sha256": "c3568124d3affa6915aa59a14f4e3617b86f339cc80cb1d661ae591173cde1d7"
+    },
+    {
+      "path": "source/v10-extracted/script-00.js",
+      "bytes": 950485,
+      "sha256": "bb0ef174520033e16a1a43f8141665f57a6bdaa2e6eb98452177c9ee08da7d72"
+    },
+    {
+      "path": "source/v10-extracted/script-01.js",
+      "bytes": 5814,
+      "sha256": "325e4177c60003217daf12b402096963eed7e775ecdb15e5420c4abf6c707575"
+    },
+    {
+      "path": "source/v10-extracted/script-02.js",
+      "bytes": 714,
+      "sha256": "049b1abc3d38263dd0325ece0b006abdb7222115f5041a3d03bfa167ade91d4c"
+    },
+    {
+      "path": "source/v10-extracted/script-03.js",
+      "bytes": 25796,
+      "sha256": "4d9289ed547ad9fd4f70f18517df029bc2244f2026d8c5ceb38518b791858fca"
+    },
+    {
+      "path": "source/v10-extracted/style-00.css",
+      "bytes": 3442,
+      "sha256": "ca021f4b3c358601f68f4dd9fad25de84d89bf3a30037ebe638805e3c505df6f"
+    },
+    {
+      "path": "source/v10-extracted/style-01.css",
+      "bytes": 382,
+      "sha256": "bbb63e94fbc432aa57f9448537f06c6a4486e418fcea2686658dff7d7f7b2ca4"
+    },
+    {
+      "path": "assets/home-base-reference.png",
+      "bytes": 1844778,
+      "sha256": "ef8395f04aac7aae8ecff456620d732dd424c8e59e3f6fb51939acb5acdd6027"
+    }
+  ]
+}
